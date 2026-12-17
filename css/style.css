@@ -1,0 +1,36 @@
+/* Shared design tokens from the Student Portal template */
+:root {
+  --header: #780000;
+  --tab: #C1121F;
+  --selected: #669BBC;
+  --navy: #003049;
+  --cream: #FDF0D5;
+  --page: #D9D9D9;
+  --white: #FFFFFF;
+  --muted: #5B6B75;
+  --line: #E3E6E8;
+  --steel-dark: #2F6B90;
+  --tint: #EAF2F7;
+  --tint-strong: #D3E4EF;
+
+  --font: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-card: 0 8px 28px rgba(0, 48, 73, .10);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; }
+body {
+  margin: 0;
+  color: var(--navy);
+  font: 15px/1.5 var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+button, input { font: inherit; }
+a { color: inherit; }
+button:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 3px solid rgba(102, 155, 188, .55);
+  outline-offset: 2px;
+}

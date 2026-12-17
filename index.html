@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to the Tuition and Payments Portal.">
+  <title>Sign In | Tuition & Payments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+  <script src="js/login.js" defer></script>
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-intro" aria-labelledby="intro-title">
+      <div class="intro-content">
+        <div class="brand-mark" aria-hidden="true">TP</div>
+        <p class="eyebrow">STUDENT PORTAL</p>
+        <h1 id="intro-title">Tuition &amp; Payments</h1>
+        <p class="intro-copy">Pay tuition, upload receipts, and track your balance — all in one place.</p>
+
+        <ul class="benefit-list">
+          <li><span class="check-icon" aria-hidden="true">✓</span> Generate your invoice in seconds</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Pay by bank transfer or e-wallet</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> See approvals and balance updates</li>
+        </ul>
+      </div>
+      <p class="intro-footer">A simpler way to manage tuition payments.</p>
+    </section>
+
+    <section class="login-panel" aria-labelledby="login-title">
+      <div class="login-card">
+        <div class="mobile-brand" aria-hidden="true">TP</div>
+        <p class="eyebrow login-eyebrow">TUITION &amp; PAYMENTS PORTAL</p>
+        <h2 id="login-title">Welcome back</h2>
+        <p class="login-subtitle">Sign in with your school account to continue.</p>
+
+        <form id="login-form" novalidate>
+          <div class="form-field">
+            <label for="email">School email or ID</label>
+            <div class="input-wrap">
+              <span class="field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <input id="email" name="email" type="text" placeholder="name@school.edu" autocomplete="username" required>
+            </div>
+            <p class="field-hint" id="role-hint" aria-live="polite">Use your registered student or treasury account.</p>
+          </div>
+
+          <div class="form-field">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <span class="field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg>
+              </span>
+              <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+              <button class="password-toggle" id="toggle-password" type="button" aria-label="Show password" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="remember-option" for="remember">
+              <input id="remember" name="remember" type="checkbox">
+              <span>Keep me signed in</span>
+            </label>
+            <a class="text-link" href="#forgot-password" id="forgot-link">Forgot password?</a>
+          </div>
+
+          <button class="login-button" type="submit">Log in</button>
+          <p class="form-message" id="form-message" role="alert" aria-live="polite"></p>
+        </form>
+
+        <div class="role-notice">
+          <span class="notice-icon" aria-hidden="true">i</span>
+          <p>Students will go to the Student Dashboard. Admin and Treasury personnel will go to the Admin Dashboard. Your role is detected automatically.</p>
+        </div>
+
+        <p class="demo-note">Prototype login only — demonstration accounts are documented in the project README.</p>
+      </div>
+      <footer class="login-footer">&copy; 2026 Tuition &amp; Payments Portal</footer>
+    </section>
+  </main>
+</body>
+</html>
