@@ -1,0 +1,540 @@
+
+/* ==========================================
+   STUDENT DASHBOARD
+   ========================================== */
+
+:root {
+    --burgundy: #780000;
+    --navy: #003049;
+    --red: #C1121F;
+    --steel-blue: #669BBC;
+    --white: #FFFFFF;
+    --cream: #FDF0D5;
+    --muted: #5B6B75;
+    --border: #E3E6E8;
+
+    --background: #F0F1F2;
+    --success: #DDF3E5;
+    --success-text: #267A49;
+    --warning: #FFF0B3;
+    --warning-text: #856404;
+    --danger: #FCE3E3;
+    --danger-text: #B42318;
+    --info: #E1EFF8;
+    --info-text: #27648A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--navy);
+}
+
+
+/* ==========================================
+   HEADER
+   ========================================== */
+
+.main-header {
+    background: var(--burgundy);
+    color: var(--cream);
+    padding: 25px 4.5% 0;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 35px;
+}
+
+.header-top h1 {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 17px;
+}
+
+.logout-button {
+    margin-left: 15px;
+    padding: 8px 14px;
+    border: 1px solid var(--cream);
+    background: transparent;
+    color: var(--cream);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    background: var(--cream);
+    color: var(--burgundy);
+}
+
+
+/* ==========================================
+   NAVIGATION
+   ========================================== */
+
+.navigation {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-link {
+    display: block;
+    min-width: 190px;
+    text-align: center;
+    padding: 20px 30px;
+    background: var(--red);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 19px;
+    border-radius: 18px 18px 0 0;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    background: var(--steel-blue);
+    color: var(--navy);
+}
+
+.nav-link.active {
+    background: var(--steel-blue);
+    color: var(--navy);
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   MAIN DASHBOARD
+   ========================================== */
+
+.dashboard-container {
+    padding: 35px 4.5%;
+    max-width: 1700px;
+    margin: auto;
+}
+
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+    gap: 20px;
+}
+
+.section-label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--steel-blue);
+}
+
+.welcome-section h2 {
+    font-size: 36px;
+    margin: 8px 0;
+}
+
+.welcome-section p {
+    color: var(--muted);
+}
+
+.semester-badge {
+    background: var(--white);
+    border: 1px solid var(--steel-blue);
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   CARD DESIGN
+   ========================================== */
+
+.card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    margin-bottom: 22px;
+}
+
+
+/* ==========================================
+   TUITION STATUS
+   ========================================== */
+
+.tuition-status {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1fr;
+    align-items: center;
+    gap: 25px;
+}
+
+.tuition-student {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--cream);
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.tuition-student h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.tuition-student p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.progress-heading {
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.progress-bar {
+    height: 12px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #E1E5EC;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0;
+    background: var(--navy);
+    transition: width 0.3s ease;
+}
+
+.progress-details,
+.progress-container p {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.remaining-balance {
+    text-align: right;
+}
+
+.remaining-balance span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.remaining-balance h2 {
+    font-size: 32px;
+    margin: 6px 0;
+}
+
+.remaining-balance small {
+    color: var(--muted);
+    display: block;
+    margin-bottom: 12px;
+}
+
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.primary-button {
+    background: var(--navy);
+    color: var(--cream);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary-button:hover {
+    background: var(--steel-blue);
+    color: var(--navy);
+}
+
+
+/* ==========================================
+   SUMMARY CARDS
+   ========================================== */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.summary-card {
+    margin-bottom: 0;
+}
+
+.summary-card span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.summary-card h2 {
+    margin: 14px 0 8px;
+    font-size: 25px;
+}
+
+.summary-card small {
+    color: var(--muted);
+}
+
+
+/* ==========================================
+   NOTIFICATIONS
+   ========================================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 12px;
+}
+
+.section-heading h3 {
+    font-size: 18px;
+}
+
+.section-heading button {
+    background: none;
+    border: none;
+    color: var(--navy);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.notification-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.notification-item:last-child {
+    border-bottom: none;
+}
+
+.notification-content {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.notification-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--cream);
+}
+
+.notification-content h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.notification-content p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-approved,
+.status-paid {
+    background: var(--success);
+    color: var(--success-text);
+}
+
+.status-pending {
+    background: var(--warning);
+    color: var(--warning-text);
+}
+
+.status-rejected {
+    background: var(--danger);
+    color: var(--danger-text);
+}
+
+.status-upcoming {
+    background: var(--info);
+    color: var(--info-text);
+}
+
+.empty-notification {
+    text-align: center;
+    color: var(--muted);
+    padding: 30px 10px;
+}
+
+
+/* ==========================================
+   INSTALLMENT TABLE
+   ========================================== */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+thead {
+    background: #E8F0F7;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    font-size: 12px;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+td {
+    padding: 16px 15px;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ==========================================
+   PREVIEW SELECTOR
+   ========================================== */
+
+.preview-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    color: var(--muted);
+}
+
+.preview-section select {
+    padding: 10px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--navy);
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 1000px) {
+
+    .tuition-status {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .remaining-balance {
+        grid-column: span 2;
+        text-align: left;
+    }
+
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .header-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .navigation {
+        overflow-x: auto;
+    }
+
+    .nav-link {
+        min-width: 125px;
+        font-size: 14px;
+        padding: 15px 12px;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .welcome-section h2 {
+        font-size: 27px;
+    }
+
+    .tuition-status {
+        grid-template-columns: 1fr;
+    }
+
+    .remaining-balance {
+        grid-column: auto;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .notification-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .preview-section {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}

@@ -3,9 +3,237 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Student Dashboard | Tuition Portal</title>
+
+    <link rel="stylesheet" href="../css/student-dashboard.css">
 </head>
 <body>
-    
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="header-top">
+
+            <h1>Student Portal</h1>
+
+            <div class="user-info">
+                <span>Welcome,</span>
+                <strong id="studentName">Student Name</strong>
+
+                <button id="logoutButton" class="logout-button" type="button">
+                    Logout
+                </button>
+            </div>
+
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="navigation">
+
+            <a href="#dashboard" class="nav-link active">
+                Dashboard
+            </a>
+
+            <a href="#pay-tuition" class="nav-link">
+                Pay Tuition
+            </a>
+
+            <a href="#check-balance" class="nav-link">
+                Check Balance
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-container">
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+
+            <div>
+                <span class="section-label">STUDENT PORTAL</span>
+
+                <h2 id="welcomeMessage">
+                    Welcome back, Student!
+                </h2>
+
+                <p>
+                    Here's where your tuition stands today.
+                </p>
+            </div>
+
+            <div class="semester-badge" id="semesterBadge">
+                1st Semester, A.Y. 2026-2027
+            </div>
+
+        </section>
+
+
+        <!-- TUITION STATUS -->
+        <section class="tuition-status card">
+
+            <div class="tuition-student">
+
+                <div class="icon-circle">₱</div>
+
+                <div>
+                    <h3>Tuition Status</h3>
+
+                    <p id="studentDetails">
+                        Student ID | Course
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="progress-container">
+
+                <div class="progress-heading">
+
+                    <strong id="progressPercentage">
+                        0% of tuition paid
+                    </strong>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="progressFill" class="progress-fill"></div>
+
+                </div>
+
+                <p id="progressDetails">
+                    Approved payments and remaining balance
+                </p>
+
+            </div>
+
+
+            <div class="remaining-balance">
+
+                <span>Remaining Balance</span>
+
+                <h2 id="remainingBalance">
+                    ₱0.00
+                </h2>
+
+                <small id="pendingAmount">
+                    Includes pending receipts
+                </small>
+
+                <button class="primary-button" data-page="pay-tuition" type="button">
+                    Pay Tuition
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUMMARY CARDS -->
+        <section class="summary-grid">
+
+            <div class="summary-card card">
+                <span>Total Tuition</span>
+                <h2 id="totalTuition">₱0.00</h2>
+                <small>Current semester</small>
+            </div>
+
+            <div class="summary-card card">
+                <span>Amount Paid</span>
+                <h2 id="amountPaid">₱0.00</h2>
+                <small>Approved payments only</small>
+            </div>
+
+            <div class="summary-card card">
+                <span>Pending Review</span>
+                <h2 id="pendingReview">₱0.00</h2>
+                <small>Receipts awaiting Treasury</small>
+            </div>
+
+            <div class="summary-card card">
+                <span>Next Due Date</span>
+                <h2 id="nextDueDate">N/A</h2>
+                <small id="nextDueAmount">No upcoming payment</small>
+            </div>
+
+        </section>
+
+
+        <!-- REMINDERS AND NOTIFICATIONS -->
+        <section class="card notification-section">
+
+            <div class="section-heading">
+
+                <h3>Reminders & Notifications</h3>
+
+                <button id="markAllRead" type="button">
+                    Mark all as read
+                </button>
+
+            </div>
+
+            <div id="notificationList">
+
+                <!-- JavaScript generates notifications here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- INSTALLMENT SCHEDULE -->
+        <section class="card installment-section">
+
+            <div class="section-heading">
+
+                <h3 id="scheduleTitle">
+                    Installment Schedule
+                </h3>
+
+                <span id="scheduleTotal">
+                    Total: ₱0.00
+                </span>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Installment</th>
+                            <th>Due Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="installmentTable">
+
+                        <!-- JavaScript generates schedule here -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <!-- Load sample data FIRST, then dashboard logic. -->
+    <script src="../js/sample-data.js"></script>
+    <script src="../js/student-dashboard.js"></script>
+
 </body>
 </html>
